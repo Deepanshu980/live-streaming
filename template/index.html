@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Streaming</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+            padding: 32px;
+        }
+        h1 {
+            text-align: center;
+            color: #2d6cdf;
+            margin-bottom: 16px;
+        }
+        .description {
+            text-align: center;
+            color: #555;
+            margin-bottom: 32px;
+            font-size: 1.2em;
+        }
+        .video-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+        img {
+            border-radius: 12px;
+            border: 2px solid #2d6cdf;
+            box-shadow: 0 2px 8px rgba(45,108,223,0.08);
+            width: 70%;
+            max-width: 600px;
+        }
+        .info {
+            margin-top: 24px;
+            color: #333;
+            font-size: 1em;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+            font-size: 0.95em;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 16px;
+            }
+            img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Live Streaming</h1>
+        <div class="description">
+            Welcome to the live video streaming page! Watch real-time video directly from your camera.<br>
+            This demo uses Flask and OpenCV to deliver seamless video streaming in your browser.
+        </div>
+        <div class="video-wrapper">
+            <img src="{{ url_for('video') }}" alt="Live Stream" />
+        </div>
+        <div class="info">
+            <ul>
+                <li>High quality, low latency video feed</li>
+                <li>Works on desktop and mobile browsers</li>
+                <li>Powered by Python, Flask, and OpenCV</li>
+                <li>Easy to customize and extend for your own projects</li>
+            </ul>
+        </div>
+    </div>
+    <footer>
+        &copy; 2025 Live Streaming Demo &mdash; Built with Flask &amp; OpenCV
+    </footer>
+</body>
+</html>
